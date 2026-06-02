@@ -1,6 +1,6 @@
-package com.indivaragroup.challenge.list.data;
+package com.indivaragroup.challenge.film.data;
 
-import com.indivaragroup.challenge.list.model.Film;
+import com.indivaragroup.challenge.film.model.Film;
 
 import java.time.LocalDate;
 import java.util.ArrayList;

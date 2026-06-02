@@ -1,4 +1,4 @@
-package com.indivaragroup.iterator.exam;
+package com.indivaragroup.iterator;
 
 import java.util.ArrayList;
 import java.util.List;

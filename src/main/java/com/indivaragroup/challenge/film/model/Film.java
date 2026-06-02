@@ -1,4 +1,4 @@
-package com.indivaragroup.challenge.list.model;
+package com.indivaragroup.challenge.film.model;
 
 import java.time.LocalDate;
 

@@ -1,7 +1,7 @@
-package com.indivaragroup.challenge.list.service;
+package com.indivaragroup.challenge.film.service;
 
-import com.indivaragroup.challenge.list.data.FilmDataProvider;
-import com.indivaragroup.challenge.list.model.Film;
+import com.indivaragroup.challenge.film.data.FilmDataProvider;
+import com.indivaragroup.challenge.film.model.Film;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -102,7 +102,6 @@ public class FilmService {
         while (iterator.hasNext()) {
             Film currentFilm = iterator.next();
 
-            // Menggabungkan data menyamping dengan operator + dan pemisah " | "
             System.out.println(sequenceNumber++ + " | " +
                     currentFilm.getArtistName() + " | " +
                     currentFilm.getAvCode() + " | " +

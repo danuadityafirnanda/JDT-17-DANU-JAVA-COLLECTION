@@ -1,4 +1,4 @@
-package com.indivaragroup.iterator.exam;
+package com.indivaragroup.iterator;
 
 import java.util.ArrayList;
 import java.util.Iterator;
@@ -8,7 +8,7 @@ public class ExampleIterator {
 
     public static void getExampleIterator() {
 
-        // Membuat list buah-buahan
+        // Membuat film buah-buahan
         List buah = new ArrayList<>();
         buah.add("Apel");
         buah.add("Mangga");
