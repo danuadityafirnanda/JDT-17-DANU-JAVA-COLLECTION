@@ -27,7 +27,7 @@ public class EmployeeServiceClean {
     }
 
 
-    public void sortByName(List<EmployeeClean> employeeCleanList){
+    private void sortByName(List<EmployeeClean> employeeCleanList){
         EmployeeFormatter.printHeader("Sorting by name");
 
         // Sorting employeeList berdasarkan nama A-Z menggunakan comparator
@@ -37,7 +37,7 @@ public class EmployeeServiceClean {
         employeeCleanList.forEach(EmployeeClean::print);
     }
 
-    public void countByGender(List<EmployeeClean> employeeCleanList){
+    private void countByGender(List<EmployeeClean> employeeCleanList){
         EmployeeFormatter.printHeader("Count by gender");
 
         // map buat nampung char gender (key) sama count (value)
@@ -52,7 +52,7 @@ public class EmployeeServiceClean {
                 System.out.printf("Jumlah Karyawan %s : %d\n",  gender == 'P' ? "Laki-laki" : "Perempuan", count));
     }
 
-    public void countByAddress(List<EmployeeClean> employeeCleanList){
+    private void countByAddress(List<EmployeeClean> employeeCleanList){
         EmployeeFormatter.printHeader("Count by address");
 
         // map buat nampung String address (key) sama count (value)
@@ -66,7 +66,7 @@ public class EmployeeServiceClean {
         addressCount.forEach((address, count)-> System.out.printf("%-15s : %d\n",  address, count));
     }
 
-    public void sortBySalary(List<EmployeeClean> employeeCleanList){
+    private void sortBySalary(List<EmployeeClean> employeeCleanList){
         EmployeeFormatter.printHeader("Sorting by salary");
 
         // Sorting employeeList berdasarkan gaji (dec) pakai comparator

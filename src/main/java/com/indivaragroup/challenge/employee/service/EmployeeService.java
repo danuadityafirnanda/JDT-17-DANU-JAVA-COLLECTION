@@ -35,11 +35,11 @@ public class EmployeeService {
         return employees;
     }
 
-    public static void printHeader(String header){
+    private void printHeader(String header){
         System.out.printf("\n=================   %-20s=================\n", header);
     }
 
-    public static void run(){
+    public void run(){
         List<Employee> employeeList = provideData();
         sortByName(employeeList);
         countByGender(employeeList);
@@ -48,7 +48,7 @@ public class EmployeeService {
     }
 
     // a-z
-    public static void sortByName(List<Employee> employeeList){
+    private void sortByName(List<Employee> employeeList){
         printHeader("Sorting by name");
 
         for (int i = 0; i < employeeList.size() - 1; i++) {
@@ -68,7 +68,7 @@ public class EmployeeService {
         }
     }
 
-    public static void countByGender(List<Employee> employeeList){
+    private void countByGender(List<Employee> employeeList){
         printHeader("Count by gender");
         int countL = 0;
         int countP = 0;
@@ -89,7 +89,7 @@ public class EmployeeService {
 
     }
 
-    public static void countByAddress(List<Employee> employeeList){
+    private void countByAddress(List<Employee> employeeList){
         printHeader("Count by address");
         List<String> addressList = new ArrayList<>();
 
@@ -107,7 +107,7 @@ public class EmployeeService {
         }
     }
 
-    public static void sortBySalary(List<Employee> employeeList){
+    private void sortBySalary(List<Employee> employeeList){
         printHeader("Sorting by salary");
 
         for (int i = 0; i < employeeList.size() - 1; i++) {
